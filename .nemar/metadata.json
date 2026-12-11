@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Mathias Rihet": {
+      "orcid": "0009-0007-3539-378X"
+    },
+    "Aurélie Clodic": {
+      "orcid": "0009-0009-6484-8143",
+      "affiliations": [
+        {
+          "name": "LAAS CNRS"
+        }
+      ]
+    },
+    "Guillaume Sarthou": {
+      "orcid": "0000-0002-4438-2763"
+    },
+    "Lisa Fredon": {},
+    "Raphaëlle Roy": {
+      "orcid": "0000-0002-4258-8397",
+      "affiliations": [
+        {
+          "name": "Institut Superieur de l'Aeronautique et de l'Espace (ISAE-SUPAERO)",
+          "identifier": "https://ror.org/04gyj6s21",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18385846",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001412",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001412",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "RITHM Dataset : Robotic Inductive Tasks to monitor Human Mental state",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "6.33 GB (62 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Continuous, non-epoched, unfiltered scalp EEG recordings from the RITHM (Robotic Inductive Tasks to monitor Human Mental state) human-robot interaction dataset. It includes 30 participants recorded across two sessions during the RITHM task, with event markers stored in EDF files. This EEG-BIDS subset omits the non-EEG LSL streams and the behavioral, ECG, EDA and PPG modalities.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "human-robot interaction"
+    },
+    {
+      "term": "mental state monitoring"
+    },
+    {
+      "term": "inductive tasks"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "0b6dc93f5b19e8e6527d0665f3e37352b00b8a536716b95f0f793a9033a90806"
+}
