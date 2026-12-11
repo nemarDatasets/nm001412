@@ -1,0 +1,10 @@
+{
+    "EEGReference": "CMS",
+    "SamplingFrequency": 500,
+    "PowerLineFrequency": 50,
+    "SoftwareFilters": "n/a",
+    "EEGChannelCount": 32,
+    "EEGPlacementScheme": "10-20",
+    "TaskName": "RITHM",
+    "Manufacturer": "Brain Products"
+}

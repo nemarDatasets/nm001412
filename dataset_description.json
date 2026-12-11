@@ -1,0 +1,21 @@
+{
+  "Name": "RITHM Dataset : Robotic Inductive Tasks to monitor Human Mental state",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Mathias Rihet",
+    "Aurélie Clodic",
+    "Guillaume Sarthou",
+    "Lisa Fredon",
+    "Raphaëlle Roy"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.18385846",
+      "URL": "https://zenodo.org/records/18385846",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.0"
+}

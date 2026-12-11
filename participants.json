@@ -1,0 +1,58 @@
+{
+    "age": {
+        "Description": "age of the participant",
+        "Units": "year"
+    },
+    "sex": {
+        "Description": "sex of the participant as reported by the participant",
+        "Levels": {
+            "Male": "male",
+            "Female": "female"
+        }
+    },
+    "language": {
+        "Description": "Language selected by the participant to perform the experiment",
+        "Levels": {
+            "en": "english",
+            "fr": "french"
+        }
+    },
+    "education_level": {
+        "Description": "Higher education level validated by the participant",
+        "Levels": {
+            "Undergraduate Degree (Bachelor)": "Undergraduate Degree (Bachelor)",
+            "Graduate Degree (Master)": "Graduate Degree (Master)",
+            "Doctorate (PhD)": "Doctorate (PhD)"
+        }
+    },
+    "professional_situation": {
+        "Description": "Professional situation reported by the participant when it performed the first experimental session",
+        "Levels": {
+            "Student": "Student",
+            "Unemployed": "Unemployed",
+            "Employed": "Employed",
+            "PhD Student": "PhD Student"
+        }
+    },
+    "robotic_knowledge": {
+        "Description": "Robotic knowledge reported by the participant when it performed the first experimental session",
+        "Levels": {
+            "0": "Not at all",
+            "5": "Very much"
+        }
+    },
+    "physiological_knowledge": {
+        "Description": "Physiological knowledge reported by the participant when it performed the first experimental session",
+        "Levels": {
+            "0": "Not at all",
+            "5": "Very much"
+        }
+    },
+    "sign_knowledge": {
+        "Description": "Sign language knowledge reported by the participant when it performed the first experimental session",
+        "Levels": {
+            "0": "Not at all",
+            "5": "Very much"
+        }
+    }
+}
