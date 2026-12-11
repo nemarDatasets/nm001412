@@ -1,12 +1,26 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "authors": [
-    "Mathias Rihet",
-    "Aurélie Clodic",
-    "Guillaume Sarthou",
-    "Lisa Fredon",
-    "Raphaëlle Roy"
+  "title": "RITHM Dataset : Robotic Inductive Tasks to monitor Human Mental state",
+  "description": "Continuous, unfiltered scalp EEG recordings from the RITHM human-robot interaction dataset, collected from 30 participants across two sessions while they performed robotic inductive tasks designed to monitor human cognitive effort and mental state. This EEG-BIDS subset provides EDF recordings with event markers. Non-EEG streams (LSL XDF, behavioral, ECG, EDA, PPG) are omitted.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "human-robot interaction"
+    },
+    {
+      "term": "cognitive effort"
+    },
+    {
+      "term": "mental state monitoring"
+    },
+    {
+      "term": "inductive reasoning"
+    }
   ],
   "related_identifiers": [
     {
@@ -23,16 +37,18 @@
       "identifier": "https://nemar.org/dataset/nm001412",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1007/s12369-025-01353-z",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "RITHM Dataset : Robotic Inductive Tasks to monitor Human Mental state",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.33 GB (62 files)"
   ],
@@ -43,28 +59,32 @@
     ".md",
     ".tsv"
   ],
-  "description": "Continuous, non-epoched, unfiltered scalp EEG recordings from the RITHM (Robotic Inductive Tasks to monitor Human Mental state) human-robot interaction dataset. It includes 30 participants recorded across two sessions during the RITHM task, with event markers stored in EDF files. This EEG-BIDS subset omits the non-EEG LSL streams and the behavioral, ECG, EDA and PPG modalities.",
-  "keywords": [
-    {
-      "term": "EEG"
+  "authors": {
+    "Mathias Rihet": {
+      "orcid": "0009-0007-3539-378X"
     },
-    {
-      "term": "human-robot interaction"
+    "Aurélie Clodic": {
+      "orcid": "0009-0009-6484-8143",
+      "affiliations": [
+        {
+          "name": "LAAS CNRS"
+        }
+      ]
     },
-    {
-      "term": "mental state monitoring"
+    "Guillaume Sarthou": {
+      "orcid": "0000-0002-4438-2763"
     },
-    {
-      "term": "inductive tasks"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    "Lisa Fredon": {},
+    "Raphaëlle Roy": {
+      "orcid": "0000-0002-4258-8397",
+      "affiliations": [
+        {
+          "name": "Institut Superieur de l'Aeronautique et de l'Espace (ISAE-SUPAERO)",
+          "identifier": "https://ror.org/04gyj6s21",
+          "scheme": "ROR"
+        }
+      ]
     }
-  ],
-  "source_hash": "0b6dc93f5b19e8e6527d0665f3e37352b00b8a536716b95f0f793a9033a90806",
-  "name": "RITHM Dataset : Robotic Inductive Tasks to monitor Human Mental state",
-  "source_url": "https://zenodo.org/records/18385846",
-  "source_doi": "10.5281/zenodo.18385846"
+  },
+  "source_hash": "dd37cdfb8a8ff241aaa096931b08b187279dac0b5c77790a4f478686b364bdde"
 }
