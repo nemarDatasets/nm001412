@@ -1,2 +1,5 @@
+1.0.1  2026-12-11
+  - Add verbatim University of Toulouse IRB approval (project n°2024_839) from companion paper 10.1007/s12369-025-01353-z, root CC-BY-4.0 LICENSE, and ensure regular-Git NeuralReport/metadata files.
+
 1.0.0 2026-12-11
   - Initial EEG-BIDS ingest from Zenodo 10.5281/zenodo.18385846 v1.

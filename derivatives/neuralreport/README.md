@@ -1,4 +1,4 @@
-# NeuralReport Quality Control & Feasibility Report
+# NeuralReport QC Summary: RITHM Dataset : Robotic Inductive Tasks to monitor Human Mental state
 
 Automated signal quality and feasibility summary for `RITHM Dataset : Robotic Inductive Tasks to monitor Human Mental state`.
 

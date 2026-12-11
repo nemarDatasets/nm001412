@@ -1,33 +1,13 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "authors": {
-    "Mathias Rihet": {
-      "orcid": "0009-0007-3539-378X"
-    },
-    "Aurélie Clodic": {
-      "orcid": "0009-0009-6484-8143",
-      "affiliations": [
-        {
-          "name": "LAAS CNRS"
-        }
-      ]
-    },
-    "Guillaume Sarthou": {
-      "orcid": "0000-0002-4438-2763"
-    },
-    "Lisa Fredon": {},
-    "Raphaëlle Roy": {
-      "orcid": "0000-0002-4258-8397",
-      "affiliations": [
-        {
-          "name": "Institut Superieur de l'Aeronautique et de l'Espace (ISAE-SUPAERO)",
-          "identifier": "https://ror.org/04gyj6s21",
-          "scheme": "ROR"
-        }
-      ]
-    }
-  },
+  "authors": [
+    "Mathias Rihet",
+    "Aurélie Clodic",
+    "Guillaume Sarthou",
+    "Lisa Fredon",
+    "Raphaëlle Roy"
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.18385846",
@@ -83,5 +63,8 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
-  "source_hash": "0b6dc93f5b19e8e6527d0665f3e37352b00b8a536716b95f0f793a9033a90806"
+  "source_hash": "0b6dc93f5b19e8e6527d0665f3e37352b00b8a536716b95f0f793a9033a90806",
+  "name": "RITHM Dataset : Robotic Inductive Tasks to monitor Human Mental state",
+  "source_url": "https://zenodo.org/records/18385846",
+  "source_doi": "10.5281/zenodo.18385846"
 }
