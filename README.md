@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001412-blue)](https://doi.org/10.82901/nemar.nm001412)
+
 # RITHM Dataset : Robotic Inductive Tasks to monitor Human Mental state
 
 Continuous, non-epoched, unfiltered scalp EEG BIDS recordings from the RITHM human-robot interaction dataset (`https://doi.org/10.5281/zenodo.18385846`, Version `1`, `CC-BY-4.0`).
