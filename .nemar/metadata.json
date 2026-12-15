@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "RITHM Dataset : Robotic Inductive Tasks to monitor Human Mental state",
-  "description": "Continuous, unfiltered scalp EEG recordings from the RITHM human-robot interaction dataset, collected from 30 participants across two sessions while they performed robotic inductive tasks designed to monitor human cognitive effort and mental state. This EEG-BIDS subset provides EDF recordings with event markers. Non-EEG streams (LSL XDF, behavioral, ECG, EDA, PPG) are omitted.",
+  "description": "The RITHM dataset contains continuous, unfiltered scalp EEG recordings from 30 participants performing robotic inductive tasks in a human-robot interaction setting, designed to monitor human cognitive effort and mental state. Each participant completed two sessions, recorded in EDF format with event markers. This EEG-BIDS subset is derived from the upstream Zenodo release and omits the non-EEG physiological and behavioral streams.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "keywords": [
@@ -57,17 +57,36 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "authors": [
-    "Mathias Rihet",
-    "Aurélie Clodic",
-    "Guillaume Sarthou",
-    "Lisa Fredon",
-    "Raphaëlle Roy"
-  ],
-  "source_hash": "dd37cdfb8a8ff241aaa096931b08b187279dac0b5c77790a4f478686b364bdde",
-  "name": "RITHM Dataset : Robotic Inductive Tasks to monitor Human Mental state",
-  "source_url": "https://zenodo.org/records/18385846",
-  "source_doi": "10.5281/zenodo.18385846"
+  "authors": {
+    "Mathias Rihet": {
+      "orcid": "0009-0007-3539-378X"
+    },
+    "Aurélie Clodic": {
+      "orcid": "0009-0009-6484-8143",
+      "affiliations": [
+        {
+          "name": "LAAS CNRS"
+        }
+      ]
+    },
+    "Guillaume Sarthou": {
+      "orcid": "0000-0002-4438-2763"
+    },
+    "Lisa Fredon": {},
+    "Raphaëlle Roy": {
+      "orcid": "0000-0002-4258-8397",
+      "affiliations": [
+        {
+          "name": "Institut Superieur de l'Aeronautique et de l'Espace (ISAE-SUPAERO)",
+          "identifier": "https://ror.org/04gyj6s21",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "methods_description": "Continuous scalp EEG was recorded in EDF format during two sessions per participant performing the RITHM robotic inductive task (task-RITHM), with event markers. Non-EEG LSL XDF streams and the behavioral, ECG, EDA and PPG modalities were omitted from this subset.",
+  "source_hash": "c2f817d9b8c929af5b9a4155b3a6d61e89cd014b76e3fd12b668a6abe90ed08f"
 }
